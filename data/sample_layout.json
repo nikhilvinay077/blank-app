@@ -1,0 +1,24 @@
+{
+  "ship": {"LBP": 300.0, "Beam": 42.0, "Draft": 9.0, "A_long": 3600.0, "A_trans": 504.0},
+  "fairleads": [
+    {"id":"FL1","x":-120,"y":-10}, {"id":"FL2","x":-60,"y":-10}, {"id":"FL3","x":0,"y":-10},
+    {"id":"FL4","x":60,"y":-10}, {"id":"FL5","x":120,"y":-10}
+  ],
+  "bollards": [
+    {"id":"B1","x":-130,"y":10}, {"id":"B2","x":-65,"y":10}, {"id":"B3","x":0,"y":10},
+    {"id":"B4","x":65,"y":10}, {"id":"B5","x":130,"y":10}
+  ],
+  "fenders": [
+    {"id":"FD1","x":-100,"y":0,"stiffness":200.0},
+    {"id":"FD2","x":-33,"y":0,"stiffness":200.0},
+    {"id":"FD3","x":33,"y":0,"stiffness":200.0},
+    {"id":"FD4","x":100,"y":0,"stiffness":200.0}
+  ],
+  "lines": [
+    {"id":"L1","fairlead":"FL1","bollard":"B1","mbl":1000.0,"type":"wire"},
+    {"id":"L2","fairlead":"FL2","bollard":"B2","mbl":1000.0,"type":"wire"},
+    {"id":"L3","fairlead":"FL3","bollard":"B3","mbl":1000.0,"type":"wire"},
+    {"id":"L4","fairlead":"FL4","bollard":"B4","mbl":1000.0,"type":"wire"},
+    {"id":"L5","fairlead":"FL5","bollard":"B5","mbl":1000.0,"type":"wire"}
+  ]
+}
